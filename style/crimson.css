@@ -1,0 +1,77 @@
+* {
+    font-family: "DejaVu Sans Mono";
+    font-size: 12px;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+#main_window {
+    background-color: #090909;
+    border-right: 1px solid #9B1428;
+}
+
+#launcher_container {
+    background-color: #090909;
+    padding: 5px;
+}
+
+button {
+    background-image: none;
+    background-color: transparent;
+    color: #EEEEEE;
+    border: 1px solid transparent;
+    padding: 10px;
+    transition: 150ms ease-in-out;
+}
+
+button:hover {
+    background-color: #291016;
+    border-color: #9B1428;
+    color: #FFFFFF;
+}
+
+button:active {
+    background-color: #9B1428;
+    border-color: #C5243B;
+}
+
+menu {
+    background-image: none;
+    background-color: #090909;
+    color: #EEEEEE;
+    border: 1px solid #9B1428;
+    border-radius: 0;
+    padding: 4px;
+    box-shadow: none;
+}
+
+menuitem {
+    background-image: none;
+    background-color: transparent;
+    color: #EEEEEE;
+    border: 1px solid transparent;
+    border-radius: 0;
+    padding: 12px 20px;
+    transition: 100ms ease-in-out;
+}
+
+menuitem:hover {
+    background-color: #9B1428;
+    border-color: #C5243B;
+    color: #FFFFFF;
+}
+
+menuitem label {
+    color: #EEEEEE;
+}
+
+menuitem:disabled label {
+    color: #777777;
+}
+
+separator {
+    background-color: #9B1428;
+    min-height: 1px;
+    margin: 4px;
+}

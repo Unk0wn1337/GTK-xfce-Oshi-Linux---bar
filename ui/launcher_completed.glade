@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk+" version="3.24" />
+  <object class="GtkImage" id="image1">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="pixbuf">../assets/power.svg</property>
+  </object>
+  <object class="GtkImage" id="image2">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="pixbuf">../assets/files.svg</property>
+  </object>
+  <object class="GtkImage" id="image3">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="pixbuf">../assets/code.svg</property>
+  </object>
+  <object class="GtkImage" id="image4">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="pixbuf">../assets/music.svg</property>
+  </object>
+  <object class="GtkImage" id="image5">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="pixbuf">../assets/browser.svg</property>
+  </object>
+  <object class="GtkApplicationWindow" id="main_window">
+    <property name="accept-focus">False</property>
+    <property name="skip-pager-hint">True</property>
+    <property name="skip-taskbar-hint">True</property>
+    <property name="resizable">False</property>
+    <property name="decorated">False</property>
+    <property name="default-height">600</property>
+    <property name="default-width">80</property>
+    <property name="title">Oshi Launcher</property>
+    <property name="can-focus">False</property>
+    <property name="type-hint">dock</property>
+    <property name="show-menubar">False</property>
+    <child>
+      <object class="GtkBox" id="launcher_container">
+        <property name="spacing">0</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="orientation">vertical</property>
+        <child>
+          <object class="GtkButton" id="power_id">
+            <property name="focus-on-click">False</property>
+            <property name="relief">none</property>
+            <property name="width-request">80</property>
+            <property name="height-request">70</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="receives-default">True</property>
+            <property name="image">image1</property>
+            <property name="always-show-image">True</property>
+            <style>
+              <class name="launcher-button" />
+            </style>
+          </object>
+          <packing>
+            <property name="expand">False</property>
+            <property name="fill">True</property>
+            <property name="position">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="files_id">
+            <property name="focus-on-click">False</property>
+            <property name="relief">none</property>
+            <property name="width-request">80</property>
+            <property name="height-request">70</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="receives-default">True</property>
+            <property name="image">image2</property>
+            <property name="always-show-image">True</property>
+            <style>
+              <class name="launcher-button" />
+            </style>
+          </object>
+          <packing>
+            <property name="expand">False</property>
+            <property name="fill">True</property>
+            <property name="position">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="programming_id">
+            <property name="focus-on-click">False</property>
+            <property name="relief">none</property>
+            <property name="width-request">80</property>
+            <property name="height-request">70</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="receives-default">True</property>
+            <property name="image">image3</property>
+            <property name="always-show-image">True</property>
+            <style>
+              <class name="launcher-button" />
+            </style>
+          </object>
+          <packing>
+            <property name="expand">False</property>
+            <property name="fill">True</property>
+            <property name="position">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="music_id">
+            <property name="focus-on-click">False</property>
+            <property name="relief">none</property>
+            <property name="width-request">80</property>
+            <property name="height-request">70</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="receives-default">True</property>
+            <property name="image">image4</property>
+            <property name="always-show-image">True</property>
+            <style>
+              <class name="launcher-button" />
+            </style>
+          </object>
+          <packing>
+            <property name="expand">False</property>
+            <property name="fill">True</property>
+            <property name="position">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="internet_id">
+            <property name="focus-on-click">False</property>
+            <property name="relief">none</property>
+            <property name="width-request">80</property>
+            <property name="height-request">70</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="receives-default">True</property>
+            <property name="image">image5</property>
+            <property name="always-show-image">True</property>
+            <style>
+              <class name="launcher-button" />
+            </style>
+          </object>
+          <packing>
+            <property name="expand">False</property>
+            <property name="fill">True</property>
+            <property name="position">4</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+    <style>
+      <class name="oshi-launcher" />
+    </style>
+  </object>
+  <object class="GtkPopover" id="power_popover">
+    <property name="modal">True</property>
+    <property name="constrain-to">none</property>
+    <property name="position">right</property>
+    <property name="relative-to">power_id</property>
+    <style>
+      <class name="oshi-popover" />
+    </style>
+    <child>
+      <object class="GtkBox" id="power_container">
+        <property name="can-focus">False</property>
+        <property name="width-request">190</property>
+        <property name="spacing">0</property>
+        <property name="orientation">vertical</property>
+        <property name="visible">True</property>
+        <child>
+          <object class="GtkButton" id="shutdown_id">
+            <property name="height-request">40</property>
+            <property name="relief">none</property>
+            <property name="label">Shut down</property>
+            <property name="visible">True</property>
+            <style>
+              <class name="menu-button" />
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkButton" id="restart_id">
+            <property name="height-request">40</property>
+            <property name="relief">none</property>
+            <property name="label">Restart</property>
+            <property name="visible">True</property>
+            <style>
+              <class name="menu-button" />
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkButton" id="logout_id">
+            <property name="height-request">40</property>
+            <property name="relief">none</property>
+            <property name="label">Log out</property>
+            <property name="visible">True</property>
+            <style>
+              <class name="menu-button" />
+            </style>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+  <object class="GtkPopover" id="files_popover">
+    <property name="modal">True</property>
+    <property name="constrain-to">none</property>
+    <property name="position">right</property>
+    <property name="relative-to">files_id</property>
+    <style>
+      <class name="oshi-popover" />
+    </style>
+    <child>
+      <object class="GtkBox" id="files_container">
+        <property name="can-focus">False</property>
+        <property name="width-request">190</property>
+        <property name="spacing">0</property>
+        <property name="orientation">vertical</property>
+        <property name="visible">True</property>
+        <child>
+          <placeholder />
+        </child>
+      </object>
+    </child>
+  </object>
+  <object class="GtkPopover" id="programming_popover">
+    <property name="modal">True</property>
+    <property name="constrain-to">none</property>
+    <property name="position">right</property>
+    <property name="relative-to">programming_id</property>
+    <style>
+      <class name="oshi-popover" />
+    </style>
+    <child>
+      <object class="GtkBox" id="programming_container">
+        <property name="can-focus">False</property>
+        <property name="width-request">190</property>
+        <property name="spacing">0</property>
+        <property name="orientation">vertical</property>
+        <property name="visible">True</property>
+        <child>
+          <placeholder />
+        </child>
+      </object>
+    </child>
+  </object>
+  <object class="GtkPopover" id="music_popover">
+    <property name="modal">True</property>
+    <property name="constrain-to">none</property>
+    <property name="position">right</property>
+    <property name="relative-to">music_id</property>
+    <style>
+      <class name="oshi-popover" />
+    </style>
+    <child>
+      <object class="GtkBox" id="music_container">
+        <property name="can-focus">False</property>
+        <property name="width-request">190</property>
+        <property name="spacing">0</property>
+        <property name="orientation">vertical</property>
+        <property name="visible">True</property>
+        <child>
+          <placeholder />
+        </child>
+      </object>
+    </child>
+  </object>
+  <object class="GtkPopover" id="internet_popover">
+    <property name="modal">True</property>
+    <property name="constrain-to">none</property>
+    <property name="position">right</property>
+    <property name="relative-to">internet_id</property>
+    <style>
+      <class name="oshi-popover" />
+    </style>
+    <child>
+      <object class="GtkBox" id="internet_container">
+        <property name="can-focus">False</property>
+        <property name="width-request">190</property>
+        <property name="spacing">0</property>
+        <property name="orientation">vertical</property>
+        <property name="visible">True</property>
+        <child>
+          <placeholder />
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>
